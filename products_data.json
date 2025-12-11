@@ -1,0 +1,14 @@
+{
+  "products": [
+    {"id": "p1", "name": "Amul Taza Milk", "category": "Dairy", "brand": "Amul", "price": 50, "stock": 0, "tags": ["vegetarian", "calcium_rich"]},
+    {"id": "p2", "name": "Nestle A+ Milk", "category": "Dairy", "brand": "Nestle", "price": 65, "stock": 10, "tags": ["vegetarian", "calcium_rich"]},
+    {"id": "p3", "name": "Amul Gold Milk", "category": "Dairy", "brand": "Amul", "price": 60, "stock": 5, "tags": ["vegetarian", "calcium_rich"]},
+    {"id": "p4", "name": "Sofit Soy Milk", "category": "Dairy", "brand": "Sofit", "price": 100, "stock": 8, "tags": ["vegetarian", "lactose_free", "vegan"]},
+    {"id": "p5", "name": "Lays Classic Salted", "category": "Snacks", "brand": "Lays", "price": 20, "stock": 0, "tags": ["vegetarian", "gluten_free"]},
+    {"id": "p6", "name": "Bingo Salted Chips", "category": "Snacks", "brand": "Bingo", "price": 18, "stock": 15, "tags": ["vegetarian"]},
+    {"id": "p7", "name": "Pringles Original", "category": "Snacks", "brand": "Pringles", "price": 90, "stock": 5, "tags": ["vegetarian", "imported"]},
+    {"id": "p8", "name": "Coke Zero", "category": "Beverage", "brand": "CocaCola", "price": 40, "stock": 0, "tags": ["sugar_free", "vegetarian"]},
+    {"id": "p9", "name": "Diet Pepsi", "category": "Beverage", "brand": "Pepsi", "price": 35, "stock": 12, "tags": ["sugar_free", "vegetarian"]},
+    {"id": "p10", "name": "Red Bull Sugarfree", "category": "Beverage", "brand": "RedBull", "price": 120, "stock": 20, "tags": ["sugar_free", "energy"]}
+  ]
+}

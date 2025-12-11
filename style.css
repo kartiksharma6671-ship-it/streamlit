@@ -1,0 +1,67 @@
+/* Global Styles - Black Background */
+body {
+    background-color: #000000;
+    color: #A9A9A9; /* Medium/Dark Grey Text */
+}
+
+/* Main container */
+.main {
+    background-color: #000000;
+    color: #A9A9A9;
+}
+
+/* Force Headers and Text to Grey */
+h1, h2, h3, h4, h5, h6, p, div, span, label, li {
+    color: #A9A9A9 !important;
+}
+
+/* Sidebar - Slightly lighter black for contrast */
+[data-testid="stSidebar"] {
+    background-color: #0a0a0a !important;
+    border-right: 1px solid #333333;
+}
+
+.sidebar .sidebar-content {
+    background-color: #0a0a0a;
+    color: #A9A9A9;
+}
+
+/* Inputs (Text boxes, Select boxes) - Dark Grey Background */
+.stTextInput>div>div>input, 
+.stTextInput>div>div>textarea,
+.stSelectbox>div>div>div,
+.stNumberInput>div>div>input {
+    background-color: #1a1a1a !important;
+    color: #e0e0e0 !important; /* Text inside input needs to be lighter to be readable */
+    border: 1px solid #333333;
+}
+
+/* Dropdown menu items */
+div[role="listbox"] ul {
+    background-color: #1a1a1a !important;
+}
+
+/* Product cards */
+.product-card {
+    background-color: #000000;
+    border: 1px solid #333333; /* Dark Grey Border */
+    padding: 1.5rem;
+    margin: 1rem 0;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(50, 50, 50, 0.1);
+}
+
+/* Price tag */
+.price {
+    font-weight: bold;
+    color: #cccccc !important; /* Lighter grey for price emphasis */
+    font-size: 1.2em;
+}
+
+/* Graph container */
+.stGraph {
+    background-color: #000000;
+    border: 1px solid #333333;
+    padding: 1rem;
+    border-radius: 8px;
+}
